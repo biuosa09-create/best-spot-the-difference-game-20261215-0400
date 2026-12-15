@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='14' height='22' x='1' y='5' fill='%238a6a3b'/%3E%3Crect width='14' height='22' x='17' y='5' fill='%23e8b84b'/%3E%3C/svg%3E">
+<title>Twin Gallery — Spot the Forger's Hand</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #171a26; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: pointer; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Twin Gallery: two near-identical paintings side by side. Click a difference on either picture to mark it on both. Find them all before the clock runs out."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
